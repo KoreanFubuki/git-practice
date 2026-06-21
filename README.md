@@ -1,0 +1,1 @@
+Hello this is a project which I am doing for the TBC IT academy homework, the project is about practicing using git commands and understanding git.
